@@ -1,0 +1,36 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36" version="29.6.0">
+  <diagram name="Page-1" id="pNviZq3hPrZ4spWI9eX1">
+    <mxGraphModel dx="3219" dy="939" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="3pq6mvw1abjCr3YS4Y9Y-1" parent="1" style="verticalLabelPosition=bottom;shadow=0;dashed=0;align=center;html=1;verticalAlign=top;shape=mxgraph.electrical.transistors.n-channel_jfet_1;" value="" vertex="1">
+          <mxGeometry height="100" width="95" x="220" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="3pq6mvw1abjCr3YS4Y9Y-3" parent="1" style="pointerEvents=1;verticalLabelPosition=bottom;shadow=0;dashed=0;align=center;html=1;verticalAlign=top;shape=mxgraph.electrical.capacitors.capacitor_1;direction=south;" value="" vertex="1">
+          <mxGeometry height="100" width="60" x="60" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="3pq6mvw1abjCr3YS4Y9Y-9" edge="1" parent="1" source="3pq6mvw1abjCr3YS4Y9Y-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="199.5714285714289" y="370" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="3pq6mvw1abjCr3YS4Y9Y-4" parent="1" style="pointerEvents=1;verticalLabelPosition=bottom;shadow=0;dashed=0;align=center;html=1;verticalAlign=top;shape=mxgraph.electrical.capacitors.capacitor_1;direction=south;" value="" vertex="1">
+          <mxGeometry height="100" width="60" x="160" y="500" as="geometry" />
+        </mxCell>
+        <mxCell id="3pq6mvw1abjCr3YS4Y9Y-5" parent="1" style="pointerEvents=1;verticalLabelPosition=bottom;shadow=0;dashed=0;align=center;html=1;verticalAlign=top;shape=mxgraph.electrical.capacitors.capacitor_1;direction=west;" value="" vertex="1">
+          <mxGeometry height="60" width="100" x="-10" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="3pq6mvw1abjCr3YS4Y9Y-6" parent="1" style="pointerEvents=1;verticalLabelPosition=bottom;shadow=0;dashed=0;align=center;html=1;verticalAlign=top;shape=mxgraph.electrical.capacitors.capacitor_1;direction=west;" value="" vertex="1">
+          <mxGeometry height="60" width="100" x="-10" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="3pq6mvw1abjCr3YS4Y9Y-7" edge="1" parent="1" source="3pq6mvw1abjCr3YS4Y9Y-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.7;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;" target="3pq6mvw1abjCr3YS4Y9Y-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3pq6mvw1abjCr3YS4Y9Y-8" edge="1" parent="1" source="3pq6mvw1abjCr3YS4Y9Y-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.68;entryDx=0;entryDy=0;entryPerimeter=0;" target="3pq6mvw1abjCr3YS4Y9Y-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

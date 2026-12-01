@@ -15,6 +15,10 @@ The most complete phonon circuit is in phonon_v1.3_dcrc_standalone.asc. It conta
 
 The twisted pair in phonon_v1.2 and phonon_v1.3 are outdated, and should be replaced by the new model.
 
+### Phonon TES bias crosstalk
+
+We are seeing a 1% crosstalk at CUTE and 10% crosstalk at NEXUS. Tes_bias_crosstalk_dcrc.asc contains simulation for thethis issue, although we could not reproduce the large crosstalk.
+
 ## Charge
 
 `charge_v1.2.2-cable-new.asc` contains the latest charge circuit model. It uses the new twisted pair model. The parameters of twisted pair is estimated with 0.6mm wire diameter, 0.65mm distance and dielectric constant of 4. The parameters are close to what Sten used. For cross coupling between wires, I use 15pF/m which is roughly 1/10 of the capacitance within the pair. This should be measured later. 
